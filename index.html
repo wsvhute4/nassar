@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>كافي نصار — الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .phone a.reverse {
+      direction: rtl;
+      unicode-bidi: bidi-override;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="lk.jpg" alt="اللوقو" class="brand-img">
+        <div>
+          <h1>كافي <span class="brand-name">نصار</span></h1>
+          <p class="tagline">قهوة بنية، لمسات أصيلة</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="قائمة">☰</button>
+        <ul class="nav-list">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#menu">المنيو</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>تذوق طعم القهوة  </h2>
+          <p>مزيج مختار بعناية، تجربة دافئة كل يوم. زورونا أو اطلب عبر الجوال.</p>
+          <a class="btn-primary" href="tel:+966566748485" class="reverse">966566748485</a>
+        </div>
+        <div class="hero-img">
+          <img src="kk.jpg" alt=" قهوة" />
+        </div>
+      </div>
+    </section>
+    <section id="menu" class="menu-section">
+      <div class="container section-head">
+        <h3>المنيو المميز</h3>
+        <p>بعض من مشروباتنا والحلى المختار</p>
+      </div>
+      <div class="container menu-grid">
+        <article class="menu-item">
+          <img src="as.jpg" alt="اسبريسو">
+          <h4>اسبريسو</h4>
+          <p>قهوة مكثفة ومشروب أساسي لعشاق القوة.</p>
+          <span class="price">10 ريال</span>
+        </article>
+        <article class="menu-item">
+          <img src="la.jpg" alt="لاتيه">
+          <h4>لاتيه</h4>
+          <p>قهوة بالحليب بنكهة ناعمة.</p>
+          <span class="price">14 ريال</span>
+        </article>
+        <article class="menu-item">
+          <img src="ka.jpg" alt="كابتشينو">
+          <h4>كابتشينو</h4>
+          <p>طبقة رغوة مثالية مع لمسة كاكاو.</p>
+          <span class="price">15 ريال</span>
+        </article>
+        <article class="menu-item">
+          <img src="ha.jpg" alt="حلويات">
+          <h4>حلويات مختارة</h4>
+          <p>معجنات طازجة تناسب القهوة.</p>
+          <span class="price">من 8 ريال</span>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="about-section">
+      <div class="container">
+        <h3>من نحن</h3>
+        <p>كافي نصار مكان يجمع بين فنجان قهوة مُعدّ بحب وجو مريح للقاءات. نختار حبوبنا ونتقن التحميص لتقديم نكهة متوازنة في كل كوب.</p>
+        <div class="about-row">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&auto=format&fit=crop&q=60" alt="المقهى" />
+          <ul>
+            <li>حِلّة مريحة للجلوس</li>
+            <li>خدمة سريعة وودية</li>
+            <li>إمكانية الطلب الهاتفي</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact-section">
+      <div class="container section-head">
+        <h3>تواصل معنا</h3>
+        <p>للطلب أو الاستفسار تواصل بالرقم أو زوروا المقهى.</p>
+      </div>
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h4>رقم الجوال</h4>
+          <p class="phone"><a href="tel:+966566748485" class="reverse">966566748485</a></p>
+        </div>
+        <div class="contact-card">
+          <h4>موقعنا</h4>
+          <p> المذنب </p>
+        </div>
+        <div class="contact-card">
+          <h4>ساعات العمل</h4>
+          <p>الأحد — الخميس: 7 صباحًا — 11 مساءً<br>الجمعة — السبت: 8 صباحًا — 12 منتصف الليل</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> كافي نصار | موبايل: <a href="tel:+966566748485" class="reverse">966566748485</a></p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const list = document.querySelector('.nav-list');
+    toggle.addEventListener('click', () => { list.classList.toggle('open'); });
+  </script>
+</body>
+</html>
